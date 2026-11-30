@@ -29,7 +29,7 @@ QString AbstractSettings::getOrganization()
 	return QCoreApplication::organizationDomain();
 
 #else
-	return QStringLiteral(VENDOR_PATH);
+	return QStringLiteral(VENDOR_SETTINGS);
 
 #endif
 }
